@@ -1,0 +1,25 @@
+# Dataset (large / redistributable separately)
+data/*
+!data/.gitkeep
+
+# Trained model artifacts
+models/*.pkl
+!models/.gitkeep
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+*.egg-info/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Gradio
+gradio_cached_examples/
+flagged/
